@@ -33,4 +33,4 @@ Decrypt & Text & Passwd -> _decryption of text only_ -> _**Text**_<br/>
 <br/>
 Encrypt/Decrypt & Text -> _CRC32 of text_ -> _**CRC32 as hex in text format**_<br/>
 Encrypt & Image -> _CRC32 of image_ -> _**CRC32 as hex in text format**_<br/><br/>
-This is handled by the server, the server selects an option based on data provided, but it is what the client has access to and can send to the server.
+This is handled by the server, the server selects an option based on data provided, but it is what the client has access to and can send to the server. So you could make a program that only requests CRC32s of the files, but do keep in mind that other data is also requested, [as depicted here].(https://github.com/LennyIndustries/LIES/wiki/How-does-it-work#diagram)
