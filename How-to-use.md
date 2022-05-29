@@ -1,6 +1,6 @@
 # Commands:<br/>
 **ALL COMMANDS MUST BE PREFIXED WITH '-'**<br/>
-**IF A COMMEND TAKES AN ARGUMENT IT MUST BE GIVER RIGHT AFTER THE COMMAND**<br/>
+**IF A COMMEND TAKES AN ARGUMENT IT MUST BE GIVEN RIGHT AFTER THE COMMAND**<br/>
 '[]' -> required.<br/>
 '{}' -> only one of all listed options.<br/>
 '()' -> optional.<br/>
