@@ -1,0 +1,1 @@
+![N|Solid](https://img.shields.io/github/last-commit/LennyIndustries/LIES) ![N|Solid](https://img.shields.io/github/repo-size/LennyIndustries/LIES) ![N|Solid](https://img.shields.io/tokei/lines/github/LennyIndustries/LIES) ![N|Solid](https://img.shields.io/github/issues/LennyIndustries/LIES) ![N|Solid](https://img.shields.io/github/issues-pr/LennyIndustries/LIES)
