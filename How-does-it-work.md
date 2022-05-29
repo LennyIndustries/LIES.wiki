@@ -11,3 +11,6 @@ The server will request the key used to encrypt data sent, the key must be encry
 ## Encryption used<br/>
 To encrypt and decrypt messages and the text if requested (full encryption/dectyption & encryption/decryption of text), Botan is used. to generate the RSA key set the server uses `Botan::RSA_PrivateKey` of size bits if provided. The keys are encoded using `Botan::PKCS8::PEM_encode` -private, `Botan::X509::PEM_encode` -public. The other encryption is based on a symmetric key: `pbkdf_iterations` with 100000 iterations, this is password-based, **Do not use salt/tweak, the server does not expect this and decryption WILL fail!** pbkdf is created as follows: `pbkdf(Botan::PBKDF::create("PBKDF2(SHA-256)"))`. To encrypt `Botan::Cipher_Mode::create("AES-256/SIV", Botan::ENCRYPTION)` is used, for decryption, `Botan::Cipher_Mode::create("AES-256/SIV", Botan::DECRYPTION);`<br/>
 Have a look at the code for precise operations.<br/>
+## Diagram<br/>
+![Untitled Document](https://user-images.githubusercontent.com/10868197/170879922-e7a7a722-e982-43bf-b496-3ff4f388f8aa.png)
+
